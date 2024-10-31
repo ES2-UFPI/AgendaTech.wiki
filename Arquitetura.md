@@ -4,6 +4,8 @@ Frontend: Exibição e interação com o usuário.
 Backend/Servidor de Aplicação: Processamento de lógica de negócios, comunicação entre serviços e gerenciamento de dados.
 Banco de Dados: Armazenamento e recuperação de dados.
 Serviço de Notificação e Mensageria: Gerenciamento de eventos em tempo real e notificações assíncronas.
+![tiers3](https://github.com/user-attachments/assets/3e1fa694-7c1f-4e20-806a-ffe30e24640f)
+
 Cada módulo será mapeado em subsistemas específicos, conforme descrito a seguir.
 
 # Detalhamento dos módulos

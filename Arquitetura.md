@@ -59,6 +59,7 @@ O diagrama de classes incluirá:
 Classe Evento: Contém informações do evento e métodos para CRUD.
 Classe Comentário: Associada a eventos, permitindo adição de comentários.
 Classe Notificação: Gera mensagens para o módulo de notificações.
+![diagramadeclasses_agendatech-Page-1 drawio](https://github.com/user-attachments/assets/fadc0550-db1e-463f-a817-0cf18984bbc9)
 
 ## Diagrama de Sequência (Exemplo: Cadastro de Evento)
 O usuário envia uma solicitação de cadastro via AgendaComponent.

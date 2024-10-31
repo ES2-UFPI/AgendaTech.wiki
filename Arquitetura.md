@@ -73,6 +73,8 @@ NotificationService é acionado para criar notificação de novo evento.
  Frontend SPA: Servido via CDN ou servidor web.
  Serviços de Notificação e Mensageria: Distribuídos para lidar com notificações (via Firebase ou RabbitMQ) e chat em tempo real (Socket.io).
 
+![diagramadeclasses_agendatech-Página-2 drawio](https://github.com/user-attachments/assets/98e746fe-1a7a-4637-a046-570f242d3dd7)
+
 # Definição Tecnológica
 Frontend: React ou Vue.js para interface interativa e modular, com Axios para comunicação com o backend.
 

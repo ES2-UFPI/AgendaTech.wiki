@@ -67,7 +67,7 @@ EventService cria a entrada no banco via EventRepository.
 NotificationService é acionado para criar notificação de novo evento.
 
 ## Diagrama de Implantação
- Servidor de Aplicação: Hospeda o backend com Node.js ou Django.
+ Servidor de Aplicação: Hospeda o backend com Django.
  Servidor de Banco de Dados: Hospeda PostgreSQL.
  Frontend SPA: Servido via CDN ou servidor web.
  Serviços de Notificação e Mensageria: Distribuídos para lidar com notificações (via Firebase ou RabbitMQ) e chat em tempo real (Socket.io).

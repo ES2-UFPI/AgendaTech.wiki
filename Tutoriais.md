@@ -1,11 +1,11 @@
-#1. Preparação do Ambiente de Trabalho
-#1.1 Ferramentas Básicas
+# 1. Preparação do Ambiente de Trabalho
+# 1.1 Ferramentas Básicas
 
 Antes de iniciar, atualize seu sistema:
 ```
 sudo apt update && sudo apt upgrade
 ```
-#1.2 Node.js e NPM (para React e Vue.js)
+# 1.2 Node.js e NPM (para React e Vue.js)
 
 Para instalar Node.js e NPM:
 

@@ -1,4 +1,5 @@
 # 1. Preparação do Ambiente de Trabalho
+Atenção: comandos foram colocados de acordo com o SO ubuntu 22
 # 1.1 Ferramentas Básicas
 
 Antes de iniciar, atualize seu sistema:

@@ -1,5 +1,8 @@
 1ª Iteração
 
+# Resumo Reuniões
+https://docs.google.com/spreadsheets/d/1Tab9xvfuGl-I5vueG_Gswzk3DbNAHS_sImbkRdpTGDA/edit?usp=sharing
+
 ## 1ª Iteração
 
 ### Informações do Sprint

@@ -29,8 +29,11 @@ https://docs.google.com/spreadsheets/d/1m6yx9Ux_vinWDh2rFF2uSeuFtb510-PT3az0gzTu
 | Backlog Item | Atividade   | Issues     | Pontos | Responsável | Finalizada |
 |--------------|-------------|------------|--------|-------------|------------|
 | **1 - Cadastro de Evento**   | Desenvolvimento de funcionalidade para criação de eventos no sistema  | #1 | 6 | [Delphino Luciani](https://github.com/dlpaf) | ☐ |
+| **2 - Conexão do DB**   | Implementar a conexão do backend com o banco de dados | #3 | 4 | [Delphino Luciani](https://github.com/dlpaf) |☐ |
 | **3 - Visualização de Eventos**   | Desenvolvimento de tela para visualização de eventos registrados  | #2 | 5 | [Vival José](https://github.com/VivalJose) | ☐ |
-| **14 - Cadastro de Evento**   | Design  | #4 | 5 | [Raimundo Neto](https://github.com/rngneto) | ☐ |
+| **14 - Design**   | Design  | #4 | 4 | [Raimundo Neto](https://github.com/rngneto) | ☐ |
+| **14 - Desenvolvimento de tela base para o front em html**   | Design  | #4 | 4 | [Raimundo Neto](https://github.com/rngneto) | ☐ |
+| **2 - Edição de Evento backend**   | Implementação de recursos para editar eventos existentes  | #3 | 5 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
 | **2 - Edição de Evento**   | Implementação de recursos para editar eventos existentes  | #3 | 5 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
 
 ### Avaliação do Desempenho

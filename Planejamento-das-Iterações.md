@@ -33,8 +33,8 @@ https://docs.google.com/spreadsheets/d/1m6yx9Ux_vinWDh2rFF2uSeuFtb510-PT3az0gzTu
 | **3 - Visualização de Eventos**   | Desenvolvimento de tela para visualização de eventos registrados  | #2 | 5 | [Vival José](https://github.com/VivalJose) | ☐ |
 | **15 - Design**   | Design  | #4 | 4 | [Raimundo Neto](https://github.com/rngneto) | ☐ |
 | **14 - Desenvolvimento de tela base para o front em html**   | Design  | #4 | 7 | [Raimundo Neto](https://github.com/rngneto) | ☐ |
-| **4 - Edição de Evento backend**   | Implementação de recursos para editar eventos existentes  | #3 | 5 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
-| **5 - Edição de Evento**   | Implementação de recursos para editar eventos existentes  | #3 | 5 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
+| **2 - Edição de Evento**   | Receber dados do frontend | #3 | 2 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
+|| Consolidação em banco de dados | #3 | 3 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
 
 ### Avaliação do Desempenho
 | Membro | Desempenho | Avaliação |

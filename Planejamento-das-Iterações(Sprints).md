@@ -43,7 +43,7 @@ https://docs.google.com/spreadsheets/d/1m6yx9Ux_vinWDh2rFF2uSeuFtb510-PT3az0gzTu
 | **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Atividades Não Desenvolvidas**    | **Pontuação** |
 |-------------------------|------------------------------------------------------|--------------------------------------|---------------|
 | [Delphino Luciani](https://github.com/dlpaf)| Coordenou as reuniões, ajudou em resolução de dúvidas.Desenvolveu o esqueleto base do backend com Django com SQLite;| Não ajudou na implementação da integração | 1.1         |
-| [Raimundo Neto](https://github.com/rngneto)| Criou a interface do front-end; desenvolveu o protótipo do calendário; criou interações reativas no design além de outras funcionalidades visuais | preparação para a integração(coleta dos dados da api | 1.1           |
+| [Raimundo Neto](https://github.com/rngneto)| Criou a interface base em html do front-end; criou interações reativas no design além de outras funcionalidades visuais | preparação para a integração(coleta dos dados da api | 1.1           |
 | [Victor Matheus](https://github.com/Matheus21098)| Ajudou na formulação do esqueleto base do backend| Faltou realizar a integração entre o front e o back, além de funcionalidades do back end | 0.9           |
 | [Vival José](https://github.com/VivalJose)| Desenvolveu a base para desenvolvimento e adicionou regra inicial de negócio | Não participou da ativamente de outras funcionalidades. deixando a equipe sobrecarregada para as demais funcionalidades | 0.9           |
 

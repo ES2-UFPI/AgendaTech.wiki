@@ -19,7 +19,7 @@ https://docs.google.com/spreadsheets/d/1m6yx9Ux_vinWDh2rFF2uSeuFtb510-PT3az0gzTu
 
 | Papel| Nome        |
 |------------------|--------------|
-| **Dono do Produto, Desenvolvedor e Revisor**   | [Delphino Luciani](https://github.com/dlpaf) |
+| **Líder, Desenvolvedor e Revisor**   | [Delphino Luciani](https://github.com/dlpaf) |
 | **Desenvolvedor e Revisor**  | [Vival José](https://github.com/VivalJose)  |
 | **Desenvolvedor e Revisor**  | [Victor Matheus](https://github.com/Matheus21098) |
 | **Desenvolvedor, Revisor e Design**          | [Raimundo Neto](https://github.com/rngneto) |

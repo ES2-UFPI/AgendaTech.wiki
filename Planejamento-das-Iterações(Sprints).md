@@ -60,6 +60,27 @@ A tabela de avaliação foi inserida como parte do planejamento da iteração, g
 
 A apresentação do Sprint Review pode ser visualizada em : [Apresentação Sprint Review](https://www.canva.com/design/DAGXr4iYsF0/bvYuWg7CO1p-n7ened91Xw/edit?utm_content=DAGXr4iYsF0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+# Sprint Review
+
+## Planejado
+Implementar as funcionalidades básicas para o início do projeto, que incluem:
+- **Front-end base**: com blocos de eventos, menus e tela de login.
+- **Back-end base**: com funcionalidades de cadastro e edição de eventos.
+
+## Implementado
+- **Front-end base**: com estrutura inicial para blocos de eventos, menus e tela de login.
+- **Back-end**: funcionalidade de cadastro de eventos implementada.
+
+---
+
+# Sprint Retrospective
+
+## Problemas
+- **Falha na comunicação inicial**: dificultou a definição de padrões de implementação.
+- **Dependência de atividades**: criou gargalos no
+
+
+
 ## 2º Iteração
 ...
 

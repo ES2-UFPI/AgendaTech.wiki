@@ -77,8 +77,14 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 
 ## Problemas
 - **Falha na comunicação inicial**: dificultou a definição de padrões de implementação.
-- **Dependência de atividades**: criou gargalos no
+- **Dependência de atividades**: criou gargalos no fluxo de trabalho.
+- **Equipe dispersa**: foco dividido entre atividades de diferentes funcionalidades.
 
+## Ações
+- **Melhorar a comunicação**: estabelecer canais claros e reuniões regulares para alinhamento.
+- **Zerar dependência de atividades**: priorizar independência no planejamento.
+- **Planejamento baseado em prioridade**: focar em uma funcionalidade por vez.
+- **Documentação clara**: registrar o que foi feito e como foi feito para evitar confusões futuras.
 
 
 ## 2º Iteração

@@ -88,7 +88,36 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 
 
 ## 2º Iteração
-...
+### Informações do Sprint
+
+| Descrição        | Valor        |
+|------------------|--------------|
+| **Data de Início**   | 10/12/2024   |
+| **Data de Término**  | 24/12/2024   |
+| **Total de Pontos**  | 20           |
+| **Duração**          | 14 dias      |
+| **Líder**            |[Victor Matheus](https://github.com/Matheus21098)      |
+
+### Papéis
+
+| Papel| Nome        |
+|------------------|--------------|
+| **Líder, Desenvolvedor e Revisor**   | [Victor Matheus](https://github.com/Matheus21098) |
+| **Desenvolvedor e Revisor**  | [Vival José](https://github.com/VivalJose)  |
+| **Desenvolvedor e Revisor**  | [Delphino Luciani](https://github.com/dlpaf) |
+| **Desenvolvedor, Revisor e Design**          | [Raimundo Neto](https://github.com/rngneto) |
+
+### História Planejada do Sprint
+
+| Backlog Item | Atividade   | Issues     | Pontos | Responsável | Finalizada |
+|--------------|-------------|------------|--------|-------------|------------|
+| **Buscar Eventos**   | Implementação de funcionalidade de busca de eventos no sistema  | --- | 3 | --- | ☐ |
+| **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | --- | 3 | --- |☐ |
+| **Filtragem de Eventos**   | Implementar filtragem de eventos disponíveis por data, preço, e outros | --- | 5 | --- | ☐ |
+| **Ordenar Eventos**   | Ordenar exibição do eventos por data, distância ou relevância | --- | 4 | --- | ☐ |
+| **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | --- | 8 | --- | ☐ |
+| **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas | --- | 2 | --- |☐ |
+| **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma | --- | 3 | --- |☐ |
 
 ### 3º Iteração
 

@@ -94,7 +94,7 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 |------------------|--------------|
 | **Data de Início**   | 10/12/2024   |
 | **Data de Término**  | 24/12/2024   |
-| **Total de Pontos**  | 27           |
+| **Total de Pontos**  | 50           |
 | **Duração**          | 14 dias      |
 | **Líder**            |[Victor Matheus](https://github.com/Matheus21098)      |
 
@@ -111,13 +111,21 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 
 | Backlog Item | Atividade   | Issues     | Pontos | Responsável | Finalizada |
 |--------------|-------------|------------|--------|-------------|------------|
+| **Cadastro de Eventos**  | Cadastro e exibição de eventos. | --- | 2 | --- | ☐ |
+| **Recorte de imagem **  | Suporte para recorte de imagem ao cadastrar eventos. | --- | 3 | --- | ☐ |
+| **Armazenamento de imagens no backend**  | Upload de imagens para o diretório /media/eventos no backend.| --- | 4 | --- | ☐ |
+| **Paginação no backend** | Paginação de eventos no frontend com suporte a backend. | --- | 4 | --- | ☐ |
+| **Tema dinâmico**  | Tema dinâmico (claro, escuro e automático) utilizando Bootstrap. | --- | 3 | --- | ☐ |
+| **Tela de criação de eventos**  | Tela de criação de eventos com validação de campos e tratamento de erros específicos. | --- | 2 | --- | ☐ |
+| **Tela de listagem de eventos**  | Tela de listagem de eventos na página principal. | --- | 3 | --- | ☐ |
+| **Integração com SQLite**  | Uso do SQLite para persistência de dados. | --- | 4 | --- | ☐ |
 | **Buscar Eventos**   | Implementação de funcionalidade de busca de eventos no sistema  | --- | 3 | --- | ☐ |
 | **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | --- | 3 | --- |☐ |
 | **Filtragem de Eventos**   | Implementar filtragem de eventos disponíveis por data, preço, e outros | --- | 3 | --- | ☐ |
 | **Ordenar Eventos**   | Ordenar exibição do eventos por data, distância ou relevância | --- | 3 | --- | ☐ |
-| **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | --- | 6 | --- | ☐ |
+| **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | --- | 5 | --- | ☐ |
 | **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas | --- | 4 | --- |☐ |
-| **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma | --- | 5 | --- |☐ |
+| **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma | --- | 4 | --- |☐ |
 
 ### 3º Iteração
 

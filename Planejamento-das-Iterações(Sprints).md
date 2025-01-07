@@ -119,12 +119,12 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Tela de listagem de eventos**  | Tela de listagem de eventos na página principal. | #36 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
 | **Integração com SQLite**  | Uso do SQLite para persistência de dados. | #57 | 4 | [Vival José](https://github.com/VivalJose) | ✅ |
 | **Buscar Eventos**   | Implementação de funcionalidade de busca de eventos no sistema  | #39 | 3 | [Victor Matheus](https://github.com/Matheus21098) | ✅ |
-| **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | --- | 3 | --- | ✅ |
+| **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | #40 | 3 | [Vival José](https://github.com/VivalJose) | ✅ |
 | **About**   | Informações sobre a Agenda Tech, desenvolvedores, etc. | #41 | 3 | [Delphino Luciani](https://github.com/dlpaf) | ✅ |
 | **Filtragem de Eventos**   | Implementar filtragem de eventos disponíveis por data, preço, e outros | #37 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
 | **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | #33 | 5 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
-| **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas | --- | 4 | [Delphino Luciani](https://github.com/dlpaf) | ⬜ |
-| **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma | --- | 4 | [Victor Matheus](https://github.com/Matheus21098) | ⬜ |
+| **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas |  | 4 | [Delphino Luciani](https://github.com/dlpaf) | ⬜ |
+| **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma |  | 4 | [Victor Matheus](https://github.com/Matheus21098) | ⬜ |
 
 # Planejamento da Iteração - Avaliação da Equipe
 
@@ -133,9 +133,9 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Atividades Não Desenvolvidas**    | **Pontuação** |
 |-------------------------|------------------------------------------------------|--------------------------------------|---------------|
 | [Delphino Luciani](https://github.com/dlpaf)| Coordenou as reuniões, ajudou em resolução de dúvidas. Concluiu a implementação do back-end;| carrossel | 1.0         |
-| [Raimundo Neto](https://github.com/rngneto)| Coordenou e contribuiu para o front-end e back-end; criou interações reativas no design além de outras funcionalidades visuais | --- | 1.2           |
+| [Raimundo Neto](https://github.com/rngneto)| Coordenou e contribuiu para o front-end e back-end; criou interações reativas no design além de outras funcionalidades visuais |  | 1.2           |
 | [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues do back e front| post-it | 0.9           |
-| [Vival José](https://github.com/VivalJose)| Conseguiu implementar as funcionalidades de funcionalidades do back-end | --- | 0.9           |
+| [Vival José](https://github.com/VivalJose)| Conseguiu implementar as funcionalidades de funcionalidades do back-end |  | 0.9           |
 
 ### Critérios de Pontuação:
 - **1.0:** Contribuição equilibrada em relação ao grupo.  

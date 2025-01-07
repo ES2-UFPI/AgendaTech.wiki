@@ -114,7 +114,7 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Recorte de imagem **  | Suporte para recorte de imagem ao cadastrar eventos. | #69 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅  |
 | **Armazenamento de imagens no backend**  | Upload de imagens para o diretório /media/eventos no backend.| #28 | 4 | [Vival José](https://github.com/VivalJose), [Delphino Luciani](https://github.com/dlpaf) | ✅  |
 | **Paginação no backend** | Paginação de eventos no frontend com suporte a backend. | #30 | 4 | [Vival José](https://github.com/VivalJose) | ✅  |
-| **Tema dinâmico**  | Tema dinâmico (claro, escuro e automático) utilizando Bootstrap. | #32 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ ] |
+| **Tema dinâmico**  | Tema dinâmico (claro, escuro e automático) utilizando Bootstrap. | #32 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅  |
 | **Tela de criação de eventos**  | Tela de criação de eventos com validação de campos e tratamento de erros específicos. | #34 | 2 | [Victor Matheus](https://github.com/Matheus21098) | ✅ |
 | **Tela de listagem de eventos**  | Tela de listagem de eventos na página principal. | #36 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
 | **Integração com SQLite**  | Uso do SQLite para persistência de dados. | #57 | 4 | [Vival José](https://github.com/VivalJose) | ✅ |

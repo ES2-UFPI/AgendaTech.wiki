@@ -1,10 +1,10 @@
-# Resumo Reuniões
+## Resumo Reuniões
 * Sprint 1: https://docs.google.com/spreadsheets/d/1m6yx9Ux_vinWDh2rFF2uSeuFtb510-PT3az0gzTugGc/edit?usp=sharing
 * Sprint 2: https://docs.google.com/spreadsheets/d/1-l_snrIsFdM3NPPsXb9F7bpkOCWzWVbE8ZfvAah7Hv4/edit?gid=1160409789#gid=1160409789
 
-## 1ª Iteração
+# 1ª Iteração
 
-### Informações do Sprint
+## Informações do Sprint
 
 | Descrição        | Valor        |
 |------------------|--------------|
@@ -14,7 +14,7 @@
 | **Duração**          | 14 dias      |
 | **Líder**            |[Delphino Luciani](https://github.com/dlpaf)      |
 
-### Papéis
+## Papéis
 
 | Papel| Nome        |
 |------------------|--------------|
@@ -23,7 +23,7 @@
 | **Desenvolvedor e Revisor**  | [Victor Matheus](https://github.com/Matheus21098) |
 | **Desenvolvedor, Revisor e Design**          | [Raimundo Neto](https://github.com/rngneto) |
 
-### História Planejada do Sprint
+## História Planejada do Sprint
 
 | Backlog Item | Atividade   | Issues     | Pontos | Responsável | Finalizada |
 |--------------|-------------|------------|--------|-------------|------------|
@@ -35,9 +35,9 @@
 | **2 - Edição de Evento**   | Receber dados do frontend | #3 | 2 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
 || Consolidação em banco de dados | #3 | 3 | [Victor Matheus](https://github.com/Matheus21098) |☐ |
 
-# Planejamento da Iteração - Avaliação da Equipe
+## Planejamento da Iteração - Avaliação da Equipe
 
-## Quadro de Avaliação da Equipe
+### Quadro de Avaliação da Equipe
 
 | **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Atividades Não Desenvolvidas**    | **Pontuação** |
 |-------------------------|------------------------------------------------------|--------------------------------------|---------------|
@@ -59,35 +59,35 @@ A tabela de avaliação foi inserida como parte do planejamento da iteração, g
 
 A apresentação do Sprint Review pode ser visualizada em : [Apresentação Sprint Review](https://www.canva.com/design/DAGXr4iYsF0/bvYuWg7CO1p-n7ened91Xw/edit?utm_content=DAGXr4iYsF0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-# Sprint Review
+## Sprint Review
 
-## Planejado
+### Planejado
 Implementar as funcionalidades básicas para o início do projeto, que incluem:
 - **Front-end base**: com blocos de eventos, menus e tela de login.
 - **Back-end base**: com funcionalidades de cadastro e edição de eventos.
 
-## Implementado
+### Implementado
 - **Front-end base**: com estrutura inicial para blocos de eventos, menus e tela de login.
 - **Back-end**: funcionalidade de cadastro de eventos implementada.
 
 ---
 
-# Sprint Retrospective
+## Sprint Retrospective
 
-## Problemas
+### Problemas
 - **Falha na comunicação inicial**: dificultou a definição de padrões de implementação.
 - **Dependência de atividades**: criou gargalos no fluxo de trabalho.
 - **Equipe dispersa**: foco dividido entre atividades de diferentes funcionalidades.
 
-## Ações
+### Ações
 - **Melhorar a comunicação**: estabelecer canais claros e reuniões regulares para alinhamento.
 - **Zerar dependência de atividades**: priorizar independência no planejamento.
 - **Planejamento baseado em prioridade**: focar em uma funcionalidade por vez.
 - **Documentação clara**: registrar o que foi feito e como foi feito para evitar confusões futuras.
 
 
-## 2º Iteração
-### Informações do Sprint
+# 2º Iteração
+## Informações do Sprint
 
 | Descrição        | Valor        |
 |------------------|--------------|
@@ -97,7 +97,7 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Duração**          | 14 dias      |
 | **Líder**            |[Victor Matheus](https://github.com/Matheus21098)      |
 
-### Papéis
+## Papéis
 
 | Papel| Nome        |
 |------------------|--------------|
@@ -106,7 +106,7 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Desenvolvedor e Revisor**  | [Delphino Luciani](https://github.com/dlpaf) |
 | **Desenvolvedor, Revisor e Design**          | [Raimundo Neto](https://github.com/rngneto) |
 
-### História Planejada do Sprint
+## História Planejada do Sprint
 
 | Backlog Item | Atividade   | Issues     | Pontos | Responsável | Finalizada |
 |--------------|-------------|------------|--------|-------------|------------|
@@ -126,12 +126,12 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas |  | 4 | [Delphino Luciani](https://github.com/dlpaf) | ⬜ |
 | **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma |  | 4 | [Victor Matheus](https://github.com/Matheus21098) | ⬜ |
 
-# Planejamento da Iteração - Avaliação da Equipe
+## Planejamento da Iteração - Avaliação da Equipe
 
-## Quadro de Avaliação da Equipe
+### Quadro de Avaliação da Equipe
 
 | **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Pontuação** |
-|-------------------------|------------------------------------------------------|--------------------------------------|---------------|
+|-------------------------|------------------------------------------------------|---------------|
 | [Delphino Luciani](https://github.com/dlpaf)| Coordenou as reuniões, ajudou em resolução de dúvidas. Concluiu a implementação do back-end; fez todas as issues designadas| 1.0         |
 | [Raimundo Neto](https://github.com/rngneto)| Coordenou e contribuiu para o front-end e back-end; criou interações reativas no design além de outras funcionalidades visuais, fez todas as issues designadas | 1.2           |
 | [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues no front-end e back-end, fez todas as issues designadas| 0.9           |
@@ -147,9 +147,9 @@ A pontuação total atribuída à equipe foi proporcional ao número de integran
 ---
 
 A tabela de avaliação foi inserida como parte do planejamento da iteração, garantindo transparência na avaliação de desempenho e possibilitando o ajuste da nota de acordo com a contribuição individual de cada membro.
-# Sprint Review
+## Sprint Review
 
-## Planejado
+### Planejado
 Concluir o desenvolvimento do front e do back, que incluem:
 * Configuração de upload de imagens.
 * Migração de modelos para otimização do banco de dados.
@@ -170,25 +170,25 @@ Concluir o desenvolvimento do front e do back, que incluem:
 * Configuração inicial do pipeline de integração contínua (CI/CD).
 
 
-## Implementado
+### Implementado
 Apenas as funcionalidades de post-it e carrossel não foram implementadas por terem sido consideradas não essenciais ao projeto durante a sprint.
 
 ---
 
-# Sprint Retrospective
+## Sprint Retrospective
 
-## Problemas
+### Problemas
 * Organização e planejamento.
 * Distribuição das atividades entre integrantes.
 * Dependência de atividades criou gargalos no fluxo de trabalho.
 * Remoção acidental da branch dev forçou a usar a branch de uma issue mais atual como nova dev
 
-## Ações
+### Ações
 * Definir melhor prazos e estimativas de esforço.
 * Melhorar distribuição de atividades entre integrantes. 
 * Planejamento baseado em prioridade focando em funcionalidades essenciais.
 
-# Issues de teste
+## Issues de teste
 | **Descrição**                                  | **Responsável**     | **Link**                                                                 |
 |------------------------------------------------|---------------------|---------------------------------------------------------------------------|
 | Testes                                         | Delphino Luciani    | [GitHub](https://github.com/...)                                         |
@@ -198,14 +198,14 @@ Apenas as funcionalidades de post-it e carrossel não foram implementadas por te
 | Testes para Dead Links (Issue #101)            | Vival Jose          | [Issue #101](https://github.com/ES2-UFPI/AgendaTech/issues/101)          |
 
 
-### 3º Iteração
+# 3º Iteração
 
-### Sprint Review
+## Sprint Review
 Planejado  
 • ...  
 Implementado  
 • ...  
-# Sprint Retrospective
+## Sprint Retrospective
 Problemas  
 • ...  
 Ações  

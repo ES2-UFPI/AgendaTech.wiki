@@ -130,12 +130,12 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 
 ## Quadro de Avaliação da Equipe
 
-| **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Atividades Não Desenvolvidas**    | **Pontuação** |
+| **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Pontuação** |
 |-------------------------|------------------------------------------------------|--------------------------------------|---------------|
-| [Delphino Luciani](https://github.com/dlpaf)| Coordenou as reuniões, ajudou em resolução de dúvidas. Concluiu a implementação do back-end;| carrossel | 1.0         |
-| [Raimundo Neto](https://github.com/rngneto)| Coordenou e contribuiu para o front-end e back-end; criou interações reativas no design além de outras funcionalidades visuais |  | 1.2           |
-| [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues do back e front| post-it | 0.9           |
-| [Vival José](https://github.com/VivalJose)| Conseguiu implementar as funcionalidades de funcionalidades do back-end |  | 0.9           |
+| [Delphino Luciani](https://github.com/dlpaf)| Coordenou as reuniões, ajudou em resolução de dúvidas. Concluiu a implementação do back-end; fez todas as issues designadas| 1.0         |
+| [Raimundo Neto](https://github.com/rngneto)| Coordenou e contribuiu para o front-end e back-end; criou interações reativas no design além de outras funcionalidades visuais, fez todas as issues designadas | 1.2           |
+| [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues no front-end e back-end, fez todas as issues designadas| 0.9           |
+| [Vival José](https://github.com/VivalJose)| Conseguiu implementar as funcionalidades de funcionalidades do back-end, fez todas as issues designadas | 0.9           |
 
 ### Critérios de Pontuação:
 - **1.0:** Contribuição equilibrada em relação ao grupo.  

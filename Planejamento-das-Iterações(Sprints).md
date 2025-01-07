@@ -1,5 +1,3 @@
-1ª Iteração
-
 # Resumo Reuniões
 Sprint 1: https://docs.google.com/spreadsheets/d/1m6yx9Ux_vinWDh2rFF2uSeuFtb510-PT3az0gzTugGc/edit?usp=sharing
 Sprint 2: https://docs.google.com/spreadsheets/d/1-l_snrIsFdM3NPPsXb9F7bpkOCWzWVbE8ZfvAah7Hv4/edit?gid=1160409789#gid=1160409789
@@ -112,21 +110,66 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 
 | Backlog Item | Atividade   | Issues     | Pontos | Responsável | Finalizada |
 |--------------|-------------|------------|--------|-------------|------------|
-| **Cadastro de Eventos**  | Cadastro e exibição de eventos. | --- | 2 | --- | ☐ |
-| **Recorte de imagem **  | Suporte para recorte de imagem ao cadastrar eventos. | --- | 3 | --- | ☐ |
-| **Armazenamento de imagens no backend**  | Upload de imagens para o diretório /media/eventos no backend.| --- | 4 | --- | ☐ |
-| **Paginação no backend** | Paginação de eventos no frontend com suporte a backend. | --- | 4 | --- | ☐ |
-| **Tema dinâmico**  | Tema dinâmico (claro, escuro e automático) utilizando Bootstrap. | --- | 3 | --- | ☐ |
-| **Tela de criação de eventos**  | Tela de criação de eventos com validação de campos e tratamento de erros específicos. | --- | 2 | --- | ☐ |
-| **Tela de listagem de eventos**  | Tela de listagem de eventos na página principal. | --- | 3 | --- | ☐ |
-| **Integração com SQLite**  | Uso do SQLite para persistência de dados. | --- | 4 | --- | ☐ |
-| **Buscar Eventos**   | Implementação de funcionalidade de busca de eventos no sistema  | --- | 3 | --- | ☐ |
-| **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | --- | 3 | --- |☐ |
-| **Filtragem de Eventos**   | Implementar filtragem de eventos disponíveis por data, preço, e outros | --- | 3 | --- | ☐ |
-| **Ordenar Eventos**   | Ordenar exibição do eventos por data, distância ou relevância | --- | 3 | --- | ☐ |
-| **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | --- | 5 | --- | ☐ |
-| **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas | --- | 4 | --- |☐ |
-| **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma | --- | 4 | --- |☐ |
+| **Cadastro de Eventos**  | Cadastro e exibição de eventos. | #26 | 2 | [Victor Matheus](https://github.com/Matheus21098) | ✅  |
+| **Recorte de imagem **  | Suporte para recorte de imagem ao cadastrar eventos. | #69 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅  |
+| **Armazenamento de imagens no backend**  | Upload de imagens para o diretório /media/eventos no backend.| #28 | 4 | [Vival José](https://github.com/VivalJose), [Delphino Luciani](https://github.com/dlpaf) | ✅  |
+| **Paginação no backend** | Paginação de eventos no frontend com suporte a backend. | #30 | 4 | [Vival José](https://github.com/VivalJose) | ✅  |
+| **Tema dinâmico**  | Tema dinâmico (claro, escuro e automático) utilizando Bootstrap. | #32 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ ] |
+| **Tela de criação de eventos**  | Tela de criação de eventos com validação de campos e tratamento de erros específicos. | #34 | 2 | [Victor Matheus](https://github.com/Matheus21098) | ✅ |
+| **Tela de listagem de eventos**  | Tela de listagem de eventos na página principal. | #36 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
+| **Integração com SQLite**  | Uso do SQLite para persistência de dados. | #57 | 4 | [Vival José](https://github.com/VivalJose) | ✅ |
+| **Buscar Eventos**   | Implementação de funcionalidade de busca de eventos no sistema  | #39 | 3 | [Victor Matheus](https://github.com/Matheus21098) | ✅ |
+| **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | --- | 3 | --- | ✅ |
+| **About**   | Informações sobre a Agenda Tech, desenvolvedores, etc. | #41 | 3 | [Delphino Luciani](https://github.com/dlpaf) | ✅ |
+| **Filtragem de Eventos**   | Implementar filtragem de eventos disponíveis por data, preço, e outros | #37 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
+| **Ordenar Eventos**   | Ordenar exibição do eventos por data, distância ou relevância | #35 | 3 | [Victor Matheus](https://github.com/Matheus21098) | ⬜  |
+| **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | --- | 5 | --- | ⬜  |
+| **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas | --- | 4 | [Delphino Luciani](https://github.com/dlpaf) | ⬜ |
+| **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma | --- | 4 | [Victor Matheus](https://github.com/Matheus21098) | ⬜ |
+
+# Planejamento da Iteração - Avaliação da Equipe
+
+## Quadro de Avaliação da Equipe
+
+| **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Atividades Não Desenvolvidas**    | **Pontuação** |
+|-------------------------|------------------------------------------------------|--------------------------------------|---------------|
+| [Delphino Luciani](https://github.com/dlpaf)| Coordenou as reuniões, ajudou em resolução de dúvidas. Concluiu a implementação do back-end;| --- | 1.0         |
+| [Raimundo Neto](https://github.com/rngneto)| Coordenou e contribuiu para o front-end e back-end; criou interações reativas no design além de outras funcionalidades visuais | --- | 1.2           |
+| [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues do back e front| Não conseguiu implementar todas as issues designadas (post-it e carrossel)| 0.9           |
+| [Vival José](https://github.com/VivalJose)| Conseguiu implementar as funcionalidades de funcionalidades do back-end | --- | 0.9           |
+
+### Critérios de Pontuação:
+- **1.0:** Contribuição equilibrada em relação ao grupo.  
+- **>1.0:** Contribuição acima da média, excedendo as expectativas.  
+- **<1.0:** Contribuição abaixo da média, com menor engajamento ou entregas incompletas.  
+
+A pontuação total atribuída à equipe foi proporcional ao número de integrantes (n = 4), e a soma das pontuações é igual a 4. 
+
+---
+
+A tabela de avaliação foi inserida como parte do planejamento da iteração, garantindo transparência na avaliação de desempenho e possibilitando o ajuste da nota de acordo com a contribuição individual de cada membro.
+# Sprint Review
+
+## Planejado
+Concluir o desenvolvimento do front e do back, que incluem:
+- **Front-end**: interfaces funcional para o front e o back.
+- **Back-end**: garantir a permanência dos dados no banco de dados e a comunicação com o front.
+
+## Implementado
+- **Front-end**: as interfaces do front foram desenvolvidas com exceção do carrossel e post-it, a do back foi concluída.
+- **Back-end**: os objetivos foram atingidos.
+
+---
+
+# Sprint Retrospective
+
+## Problemas
+- **Gerenciamento de tempo**: dificultou a organização e planejamento.
+- **Dependência de atividades**: criou gargalos no fluxo de trabalho.
+
+## Ações
+- **Melhorar a organização**: estabelecer canais claros e reuniões regulares para alinhamento.
+- **Planejamento baseado em prioridade**: focar em uma funcionalidade por vez.
 
 ### 3º Iteração
 

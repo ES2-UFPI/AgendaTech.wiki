@@ -181,7 +181,7 @@ Apenas as funcionalidades de post-it e carrossel não foram implementadas por te
 * Organização e planejamento.
 * Distribuição das atividades entre integrantes.
 * Dependência de atividades criou gargalos no fluxo de trabalho.
-* Remoção acidental da branch dev forçou a usar a branch de uma issue mais atual como nova dev
+* Remoção acidental de arquivos da branch dev forçou a usar uma branch de uma issue mais recente como nova dev.
 
 ### Ações
 * Definir melhor prazos e estimativas de esforço.

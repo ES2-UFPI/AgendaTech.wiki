@@ -151,24 +151,44 @@ A tabela de avaliação foi inserida como parte do planejamento da iteração, g
 
 ## Planejado
 Concluir o desenvolvimento do front e do back, que incluem:
-- **Front-end**: interfaces funcional para o front e o back.
-- **Back-end**: garantir a permanência dos dados no banco de dados e a comunicação com o front.
+* Configuração de upload de imagens.
+* Migração de modelos para otimização do banco de dados.
+* Funcionalidade de recorte de imagens.
+* Registro de usuários (endpoint e componente).
+* Listagem de eventos (endpoint, tela e estilização).
+* Criação de eventos.
+* Tela "Minha Conta" (funcionalidade e estilos).
+* Login de usuários (funcionalidade e estilos).
+* Página "Não Encontrada" (404) configurada com estilos.
+* Dropdown para usuários configurado no componente UserDropdown.
+* Estilização aprimorada da barra de navegação (Navbar).
+* Estilo adicionado para o componente de registro de usuários.
+* Rodapé estilizado adicionado ao projeto.
+* Lógica para alternância de cores no tema via ThemeToggle.js.
+* Componente UserList.js configurado para exibir usuários.
+* Atualização da página "Sobre".
+* Configuração inicial do pipeline de integração contínua (CI/CD).
+
 
 ## Implementado
-- **Front-end**: as interfaces do front foram desenvolvidas com exceção do carrossel e post-it, a do back foi concluída.
-- **Back-end**: os objetivos foram atingidos.
+Apenas as funcionalidades de post-it e carrossel não foram implementadas por terem sido consideradas não essenciais ao projeto durante a sprint.
 
 ---
 
 # Sprint Retrospective
 
 ## Problemas
-- **Gerenciamento de tempo**: dificultou a organização e planejamento.
-- **Dependência de atividades**: criou gargalos no fluxo de trabalho.
+* Organização e planejamento.
+* Distribuição das atividades entre integrantes.
+* Dependência de atividades criou gargalos no fluxo de trabalho.
+* Remoção acidental da branch dev forçou a usar a branch de uma issue mais atual como nova dev
 
 ## Ações
-- **Melhorar a organização**: estabelecer canais claros e reuniões regulares para alinhamento.
-- **Planejamento baseado em prioridade**: focar em uma funcionalidade por vez.
+* Definir melhor prazos e estimativas de esforço.
+* Melhorar distribuição de atividades entre integrantes. 
+* Planejamento baseado em prioridade focando em funcionalidades essenciais.
+
+# Issues de teste
 
 ### 3º Iteração
 

@@ -93,7 +93,7 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 |------------------|--------------|
 | **Data de Início**   | 10/12/2024   |
 | **Data de Término**  | 24/12/2024   |
-| **Total de Pontos**  | 50           |
+| **Total de Pontos**  | 47           |
 | **Duração**          | 14 dias      |
 | **Líder**            |[Victor Matheus](https://github.com/Matheus21098)      |
 
@@ -122,7 +122,6 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | --- | 3 | --- | ✅ |
 | **About**   | Informações sobre a Agenda Tech, desenvolvedores, etc. | #41 | 3 | [Delphino Luciani](https://github.com/dlpaf) | ✅ |
 | **Filtragem de Eventos**   | Implementar filtragem de eventos disponíveis por data, preço, e outros | #37 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
-| **Ordenar Eventos**   | Ordenar exibição do eventos por data, distância ou relevância | #35 | 3 | [Victor Matheus](https://github.com/Matheus21098) | ⬜  |
 | **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | --- | 5 | --- | ⬜  |
 | **Post-it**   | Lembrete na página inicial para os 3 eventos inscritos com datas mais próximas | --- | 4 | [Delphino Luciani](https://github.com/dlpaf) | ⬜ |
 | **Carrossel**  | Carrossel na página inicial com um banner dos 3 eventos mais acessados na plataforma | --- | 4 | [Victor Matheus](https://github.com/Matheus21098) | ⬜ |

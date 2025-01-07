@@ -171,7 +171,7 @@ Concluir o desenvolvimento do front e do back, que incluem:
 
 
 ### Implementado
-Apenas as funcionalidades de post-it e carrossel não foram implementadas por terem sido consideradas não essenciais ao projeto durante a sprint.
+Apenas as funcionalidades de post-it não foi implementada por ter sido considerada não essenciais ao projeto durante a sprint.
 
 ---
 

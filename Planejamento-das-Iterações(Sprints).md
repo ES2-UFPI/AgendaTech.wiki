@@ -118,8 +118,8 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 | **Tela de criação de eventos**  | Tela de criação de eventos com validação de campos e tratamento de erros específicos. | #34 | 2 | [Victor Matheus](https://github.com/Matheus21098) | ✅ |
 | **Tela de listagem de eventos**  | Tela de listagem de eventos na página principal. | #36 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
 | **Integração com SQLite**  | Uso do SQLite para persistência de dados. | #57 | 4 | [Vival José](https://github.com/VivalJose) | ✅ |
-| **Buscar Eventos**   | Implementação de funcionalidade de busca de eventos no sistema  | #39 | 3 | [Victor Matheus](https://github.com/Matheus21098) | ✅ |
-| **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | #40 | 3 | [Vival José](https://github.com/VivalJose) | ✅ |
+| **Buscar Eventos**   | Implementação de funcionalidade de busca de eventos no sistema  | #39 | 3 | [Victor Matheus](https://github.com/Matheus21098) | ⬜ |
+| **Meus Eventos**   | Implementar aba com eventos que o usuário se inscreveu | #40 | 3 | [Vival José](https://github.com/VivalJose) | ⬜ |
 | **About**   | Informações sobre a Agenda Tech, desenvolvedores, etc. | #41 | 3 | [Delphino Luciani](https://github.com/dlpaf) | ✅ |
 | **Filtragem de Eventos**   | Implementar filtragem de eventos disponíveis por data, preço, e outros | #37 | 3 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
 | **Área de Usuário**   | Menu dropdown com opções de ver ingressos, lista de desejos, gerenciar conta, central de ajuda e sair da conta atual | #33 | 5 | [Raimundo Neto](https://github.com/rngneto) | ✅ |
@@ -171,7 +171,7 @@ Concluir o desenvolvimento do front e do back, que incluem:
 
 
 ### Implementado
-Apenas as funcionalidades de post-it não foi implementada por ter sido considerada não essenciais ao projeto durante a sprint.
+Post-it não foi implementada por ter sido considerada não essenciais ao projeto durante a sprint, meus eventos e buscar eventos não foram implementadas ainda.
 
 ---
 

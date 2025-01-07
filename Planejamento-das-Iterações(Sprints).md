@@ -93,7 +93,7 @@ Implementar as funcionalidades básicas para o início do projeto, que incluem:
 |------------------|--------------|
 | **Data de Início**   | 10/12/2024   |
 | **Data de Término**  | 24/12/2024   |
-| **Total de Pontos**  | 47           |
+| **Total de Pontos**  | 46           |
 | **Duração**          | 14 dias      |
 | **Líder**            |[Victor Matheus](https://github.com/Matheus21098)      |
 

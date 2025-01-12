@@ -205,7 +205,7 @@ Post-it não foi implementada por ter sido considerada não essenciais ao projet
 |------------------|--------------|
 | **Data de Início**   | 14/012024   |
 | **Data de Término**  | 21/01/2024   |
-| **Total de Pontos**  | 34          |
+| **Total de Pontos**  | 39          |
 | **Duração**          | 7 dias      |
 | **Líder**            |[Delphino Luciani](https://github.com/dlpaf)|
 
@@ -225,10 +225,11 @@ Post-it não foi implementada por ter sido considerada não essenciais ao projet
 | **Sobre de Eventos**  | Adição da página de sobre de cada evento | # | 4 | [Raimundo Neto](https://github.com/rngneto) | ☐  |
 | **Chat Global**  | Aba de Chat para comunicação Global de seus usuários | # | 6 | [Delphino Luciani](https://github.com/dlpaf) | ☐  |
 | **Inscrição em eventos e ingresso**  | Permitir se inscrever em eventos para aparecer na aba meus eventos e gerar ticket de entrada| # | 8 | [Raimundo Neto](https://github.com/rngneto)  | ☐  |
-| **Lista de desejo**  | Permitir se inscrever um evento em sua lista de desejos  | # | 5 | [Victor Matheus](https://github.com/Matheus21098) | ☐  |
+| **Lista de desejo**  | Permitir se inscrever um evento em sua lista de desejos  | # | 5 | [Raimundo Neto](https://github.com/rngneto) | ☐  |
 | **Ampliar e melhorar Testes unitários**  | Desenvolver testes que tenham cobertura e qualidade melhor | # | 6 | [Vival José](https://github.com/VivalJose) [Delphino Luciani](https://github.com/dlpaf)| ☐  |
 | **Ampliar e melhorar Testes de integração**  | Fazer testes para testar os endpoints e a correta ligação front e back | # | 6 | [Raimundo Neto](https://github.com/rngneto) [Victor Matheus](https://github.com/Matheus21098)| ☐  |
-| **Encontrar e Aplicar aprendizado de Refactor**  | Encontrar no código possibilidade de refactor, assim como visto na aula do dia 09/01/2025 dos conceitos de refactor | # | 7 | [Vival José](https://github.com/VivalJose) [Delphino Luciani](https://github.com/dlpaf)[Raimundo Neto](https://github.com/rngneto)[Victor Matheus](https://github.com/Matheus21098) | ☐  |
+| **Busca de Eventos**  | Corrigir a lógica do buscar eventos | # | 4 | [Victor Matheus](https://github.com/Matheus21098)| ☐  |
+| **Encontrar e Aplicar aprendizado de Refactor**  | Encontrar no código possibilidade de refactor, assim como visto na aula do dia 09/01/2025 dos conceitos de refactor | # | 8 | [Vival José](https://github.com/VivalJose) [Delphino Luciani](https://github.com/dlpaf)[Raimundo Neto](https://github.com/rngneto)[Victor Matheus](https://github.com/Matheus21098) | ☐  |
 
 
 ## Planejamento da Iteração - Avaliação da Equipe

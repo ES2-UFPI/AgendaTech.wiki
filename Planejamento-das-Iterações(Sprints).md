@@ -1,6 +1,7 @@
 # Resumo Reuniões
 * Sprint 1: https://docs.google.com/spreadsheets/d/1m6yx9Ux_vinWDh2rFF2uSeuFtb510-PT3az0gzTugGc/edit?usp=sharing
 * Sprint 2: https://docs.google.com/spreadsheets/d/1-l_snrIsFdM3NPPsXb9F7bpkOCWzWVbE8ZfvAah7Hv4/edit?gid=1160409789#gid=1160409789
+* Sprint 3: https://docs.google.com/spreadsheets/d/10q04k8-cr64DTwQGCTVqwhwoAEyGY7ozsG4EBlEWDek/edit?gid=1160409789#gid=1160409789
 
 # 1ª Iteração
 

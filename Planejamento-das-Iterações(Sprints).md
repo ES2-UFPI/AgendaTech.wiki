@@ -223,20 +223,26 @@ Post-it não foi implementada por ter sido considerada não essenciais ao projet
 
 | Backlog Item | Atividade   | Issues     | Pontos | Responsável | Finalizada |
 |--------------|-------------|------------|--------|-------------|------------|
-| **Sobre de Eventos**  | Adição da página de sobre de cada evento | #42 | 4 | [Raimundo Neto](https://github.com/rngneto) | ☐  |
+| **Sobre de Eventos**  | Adição da página de sobre de cada evento | #42 | 4 | [Raimundo Neto](https://github.com/rngneto) | ✅  |
 | **Chat Global**  | Aba de Chat para comunicação Global de seus usuários | #113 | 6 | [Delphino Luciani](https://github.com/dlpaf) | ☐  |
-| **Inscrição em eventos e ingresso**  | Permitir se inscrever em eventos para aparecer na aba meus eventos e gerar ticket de entrada| #114 | 8 | [Raimundo Neto](https://github.com/rngneto)  | ☐  |
-| **Lista de desejo**  | Permitir se inscrever um evento em sua lista de desejos  | #115 | 5 | [Raimundo Neto](https://github.com/rngneto) | ☐  |
-| **Ampliar e melhorar Testes unitários**  | Desenvolver testes que tenham cobertura e qualidade melhor | #116 | 6 | [Vival José](https://github.com/VivalJose) [Delphino Luciani](https://github.com/dlpaf)| ☐  |
-| **Ampliar e melhorar Testes de integração**  | Fazer testes para testar os endpoints e a correta ligação front e back | #117 | 6 | [Raimundo Neto](https://github.com/rngneto) [Victor Matheus](https://github.com/Matheus21098)| ☐  |
-| **Busca de Eventos**  | Corrigir a lógica do buscar eventos | #118 | 4 | [Victor Matheus](https://github.com/Matheus21098)| ☐  |
-| **Encontrar e Aplicar aprendizado de Refactor**  | Encontrar no código possibilidade de refactor, assim como visto na aula do dia 09/01/2025 dos conceitos de refactor | #119 #120 #121 #122 | 8 | [Vival José](https://github.com/VivalJose) [Delphino Luciani](https://github.com/dlpaf)[Raimundo Neto](https://github.com/rngneto)[Victor Matheus](https://github.com/Matheus21098) | ☐  |
+| **Inscrição em eventos e ingresso**  | Permitir se inscrever em eventos para aparecer na aba meus eventos e gerar ticket de entrada| #114 | 8 | [Raimundo Neto](https://github.com/rngneto)  | ✅ |
+| **Lista de desejo**  | Permitir se inscrever um evento em sua lista de desejos  | #115 | 5 | [Raimundo Neto](https://github.com/rngneto) | ✅  |
+| **Ampliar e melhorar Testes unitários**  | Desenvolver testes que tenham cobertura e qualidade melhor | #116 | 6 | [Vival José](https://github.com/VivalJose) [Delphino Luciani](https://github.com/dlpaf)| ✅  |
+| **Ampliar e melhorar Testes de integração**  | Fazer testes para testar os endpoints e a correta ligação front e back | #117 | 6 | [Raimundo Neto](https://github.com/rngneto) [Victor Matheus](https://github.com/Matheus21098)| ✅  |
+| **Busca de Eventos**  | Corrigir a lógica do buscar eventos | #118 | 4 | [Victor Matheus](https://github.com/Matheus21098)| ✅  |
+| **Encontrar e Aplicar aprendizado de Refactor**  | Encontrar no código possibilidade de refactor, assim como visto na aula do dia 09/01/2025 dos conceitos de refactor | #119 #120 #121 #122 | 8 | [Vival José](https://github.com/VivalJose) [Delphino Luciani](https://github.com/dlpaf)[Raimundo Neto](https://github.com/rngneto)[Victor Matheus](https://github.com/Matheus21098) | ✅  |
 
 
 ## Planejamento da Iteração - Avaliação da Equipe
 
 ### Quadro de Avaliação da Equipe
-      |
+| **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Pontuação** |
+|-------------------------|------------------------------------------------------|---------------|
+| [Delphino Luciani](https://github.com/dlpaf)| Ajudou em resolução de dúvidas, contribuiu na implementação do back-end; fez todas as issues designadas| 1.1         |
+| [Raimundo Neto](https://github.com/rngneto)|  Contribuiu para a comunicação entre front-end e back-end, correção de bugs, tirou dúvidas e criou interações reativas no design além de outras funcionalidades visuais, fez todas as issues designadas | 1.1           |
+| [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues no front-end e back-end, fez todas as issues designadas| 0.9           |
+| [Vival José](https://github.com/VivalJose)| Conseguiu implementar as funcionalidades de funcionalidades do back-end relacionadas ao banco de dados, fez todas as issues designadas | 0.9           |
+
 
 ### Critérios de Pontuação:
 - **1.0:** Contribuição equilibrada em relação ao grupo.  
@@ -251,3 +257,46 @@ A tabela de avaliação foi inserida como parte do planejamento da iteração, g
 ## Sprint Review
 
 ### Planejado
+Concluir o desenvolvimento do front e do back, que incluem:
+* Desenvolvimento do Sobre de Eventos.
+* Implementar Funcionalidade de Inscrição.
+* Funcionalidade de Adicionar Evento na lista de desejos.
+* Desenvolvimento de testes robusto.
+* Analisar e aplicar os conceitos de Refactor no código.
+
+
+### Implementado
+Chat Global não foi implementado, devido a maior prioridade de outras issues(refactor, sobre de eventos) e o curto tempo de desenvolvimento da sprint 
+
+---
+
+## Sprint Retrospective
+
+### Problemas
+* Distribuição das atividades entre integrantes.
+* Dependência de atividades criou gargalos no fluxo de trabalho.
+* Remoção acidental de arquivos da branch dev forçou a usar uma branch de uma issue mais recente como nova dev.
+
+### Ações
+* Definir melhor prazos e estimativas de esforço.
+* Melhorar distribuição de atividades entre integrantes. 
+* Planejamento baseado em prioridade focando em funcionalidades essenciais.
+
+## Issues de teste
+| **Descrição**                                  | **Responsável**     | **Link**                                                                 |
+|------------------------------------------------|---------------------|---------------------------------------------------------------------------|
+| Testes                                         | Delphino Luciani    | [GitHub](https://github.com/...)                                         |
+| Testes                                         | Raimundo Nonato     | [GitHub](https://github.com/...)                                         |
+| Teste para Busca de Evento (Issue #39)         | Victor Matheus      | [Issue #109](https://github.com/ES2-UFPI/AgendaTech/issues/109)           |
+| Testes para a página não encontrada (Issue #100) | Vival Jose         | [Issue #100](https://github.com/ES2-UFPI/AgendaTech/issues/100)          |
+| Testes para Dead Links (Issue #101)            | Vival Jose          | [Issue #101](https://github.com/ES2-UFPI/AgendaTech/issues/101)          |
+
+
+## Issues de Refactor
+| **Descrição**                                  | **Responsável**     | **Link**                                                                 |
+|------------------------------------------------|---------------------|---------------------------------------------------------------------------|
+| Refactor Delphino        (Issue #119)                                  | Delphino Luciani    | [Issue #119](https://github.com/ES2-UFPI/AgendaTech/issues/119)                                         |
+| Refactor Raimundo        (Issue #122)                                 | Raimundo Nonato     | [Issue #122](https://github.com/ES2-UFPI/AgendaTech/issues/122)                                         |
+| Refactor Victor(Issue #39)         | Victor Matheus      | [Issue #12](https://github.com/ES2-UFPI/AgendaTech/issues/120)           |
+| Refactor Vival (Issue #100) | Vival Jose         | [Issue #121](https://github.com/ES2-UFPI/AgendaTech/issues/121)          |
+

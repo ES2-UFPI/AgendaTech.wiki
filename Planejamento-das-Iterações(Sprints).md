@@ -238,9 +238,9 @@ Post-it não foi implementada por ter sido considerada não essenciais ao projet
 ### Quadro de Avaliação da Equipe
 | **Nome do Integrante** | **Descrição das Atividades Desenvolvidas**            | **Pontuação** |
 |-------------------------|------------------------------------------------------|---------------|
-| [Delphino Luciani](https://github.com/dlpaf)| Ajudou em resolução de dúvidas, contribuiu na implementação do back-end; fez todas as issues designadas| 1.1         |
+| [Delphino Luciani](https://github.com/dlpaf)| Ajudou em resolução de dúvidas, contribuiu na implementação do back-end; fez todas as issues designadas| 1.2         |
 | [Raimundo Neto](https://github.com/rngneto)|  Contribuiu para a comunicação entre front-end e back-end, correção de bugs, tirou dúvidas e criou interações reativas no design além de outras funcionalidades visuais, fez todas as issues designadas | 1.1           |
-| [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues no front-end e back-end, fez todas as issues designadas| 0.9           |
+| [Victor Matheus](https://github.com/Matheus21098)| Contribuiu na implementação de issues no front-end e back-end, fez todas as issues designadas| 0.8           |
 | [Vival José](https://github.com/VivalJose)| Conseguiu implementar as funcionalidades de funcionalidades do back-end relacionadas ao banco de dados, fez todas as issues designadas | 0.9           |
 
 

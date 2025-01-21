@@ -295,3 +295,12 @@ Chat Global não foi implementado, devido a maior prioridade de outras issues(re
 | Refactor Victor (Issue #120)         | Victor Matheus      | [Issue #120](https://github.com/ES2-UFPI/AgendaTech/issues/120)           |
 | Refactor Vival (Issue #100) | Vival Jose         | [Issue #121](https://github.com/ES2-UFPI/AgendaTech/issues/121)          |
 
+## 📜 Resumo dos Padrões Utilizados
+
+| **Categoria**      | **Padrões Utilizados**                   |
+|-------------------|------------------------------------------|
+| **Criacionais**    | Factory Method, Builder                 |
+| **Estruturais**    | Adapter, Facade, Decorator              |
+| **Comportamentais**| Observer, Strategy, Template Method     |
+
+

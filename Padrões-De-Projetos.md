@@ -138,3 +138,11 @@ const handleSubmit = async (event) => {
   await enviarDados();
   limparFormulario();
 };
+```
+## 📜 Resumo dos Padrões Utilizados
+
+| **Categoria**      | **Padrões Utilizados**                   |
+|-------------------|------------------------------------------|
+| **Criacionais**    | Factory Method, Builder                 |
+| **Estruturais**    | Adapter, Facade, Decorator              |
+| **Comportamentais**| Observer, Strategy, Template Method     |

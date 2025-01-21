@@ -295,6 +295,32 @@ Chat Global não foi implementado, devido a maior prioridade de outras issues(re
 | Refactor Victor (Issue #120)         | Victor Matheus      | [Issue #120](https://github.com/ES2-UFPI/AgendaTech/issues/120)           |
 | Refactor Vival (Issue #100) | Vival Jose         | [Issue #121](https://github.com/ES2-UFPI/AgendaTech/issues/121)          |
 
+# 📘 Resumo dos Padrões de Projeto Utilizados
+
+O projeto adota diversos **padrões de projeto** para garantir **escalabilidade, manutenção e reutilização de código**, seguindo as melhores práticas do desenvolvimento de software. Os padrões aplicados estão divididos em três categorias principais: **Criacionais**, **Estruturais** e **Comportamentais**, conforme detalhado a seguir.
+
+## 🏗️ Padrões Criacionais
+Os padrões criacionais são utilizados para facilitar a criação de objetos de forma controlada e eficiente. Os principais padrões aplicados são:
+
+- **Factory Method**: Utilizado para gerenciar a criação de estados com `useState` em diversos componentes.
+- **Builder**: Aplicado na construção de objetos complexos, como `FormData`, para envio de formulários.
+
+## 🏛️ Padrões Estruturais
+Os padrões estruturais auxiliam na composição de classes e objetos para formar estruturas maiores e mais eficientes. O projeto incorpora os seguintes padrões:
+
+- **Adapter**: Utilizado para adaptar bibliotecas externas nos componentes de recorte de imagens.
+- **Facade**: Encapsula operações complexas, oferecendo uma interface simplificada para o desenvolvedor.
+- **Decorator**: Permite adicionar funcionalidades aos componentes de maneira flexível sem alterar sua estrutura.
+
+## ⚙️ Padrões Comportamentais
+Os padrões comportamentais focam na interação entre objetos, promovendo a comunicação eficiente e o baixo acoplamento. Os padrões adotados incluem:
+
+- **Observer**: Implementado com `useEffect` para reagir a mudanças de estado em componentes.
+- **Strategy**: Utilizado para aplicar diferentes estratégias de filtro de eventos.
+- **Template Method**: Define uma estrutura de fluxo comum para submissão de formulários reutilizados com variações mínimas.
+
+---
+
 ## 📜 Resumo dos Padrões Utilizados
 
 | **Categoria**      | **Padrões Utilizados**                   |
@@ -302,5 +328,9 @@ Chat Global não foi implementado, devido a maior prioridade de outras issues(re
 | **Criacionais**    | Factory Method, Builder                 |
 | **Estruturais**    | Adapter, Facade, Decorator              |
 | **Comportamentais**| Observer, Strategy, Template Method     |
+
+---
+
+Para mais detalhes sobre os padrões de projeto utilizados e suas implementações, consulte a documentação completa disponível na **[Wiki do Projeto](https://github.com/ES2-UFPI/AgendaTech/wiki/Padr%C3%B5es-De-Projetos)**.
 
 

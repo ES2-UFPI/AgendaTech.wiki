@@ -1,5 +1,11 @@
 # 📊 Retrospectiva Geral
 
+Ao final do projeto, acreditamos que a disciplina de **Engenharia de Software II (ES2)** desempenha um papel fundamental na formação dos alunos, pois permite a aplicação prática de conceitos teóricos essenciais ao desenvolvimento de software em equipe. Durante a disciplina, tivemos a oportunidade de vivenciar todo o ciclo de vida de um projeto de software, desde o planejamento inicial até a entrega final, enfrentando desafios reais que refletem o ambiente profissional.
+
+Entre os principais aprendizados obtidos, destacamos a importância da **metodologia ágil**, que nos proporcionou uma visão clara de como dividir o trabalho em **sprints**, definir prioridades e adaptar-se às mudanças de requisitos ao longo do tempo. A prática com ferramentas como **GitHub Projects**, **issues**, e a realização de **reuniões periódicas** nos ajudou a entender a importância da organização e do acompanhamento contínuo do progresso do projeto.
+
+Outro aspecto relevante foi a aplicação de **padrões de projeto**, que contribuíram para a criação de um código mais organizado, reutilizável e de fácil manutenção.
+
 ## ✅ Prós e Contras do Processo Adotado
 
 ### **Prós**

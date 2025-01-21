@@ -295,6 +295,6 @@ Chat Global não foi implementado, devido a maior prioridade de outras issues(re
 |------------------------------------------------|---------------------|---------------------------------------------------------------------------|
 | Refactor Delphino        (Issue #119)                                  | Delphino Luciani    | [Issue #119](https://github.com/ES2-UFPI/AgendaTech/issues/119)                                         |
 | Refactor Raimundo        (Issue #122)                                 | Raimundo Nonato     | [Issue #122](https://github.com/ES2-UFPI/AgendaTech/issues/122)                                         |
-| Refactor Victor(Issue #39)         | Victor Matheus      | [Issue #12](https://github.com/ES2-UFPI/AgendaTech/issues/120)           |
+| Refactor Victor (Issue #120)         | Victor Matheus      | [Issue #120](https://github.com/ES2-UFPI/AgendaTech/issues/120)           |
 | Refactor Vival (Issue #100) | Vival Jose         | [Issue #121](https://github.com/ES2-UFPI/AgendaTech/issues/121)          |
 

@@ -273,13 +273,11 @@ Chat Global não foi implementado, devido a maior prioridade de outras issues(re
 ## Sprint Retrospective
 
 ### Problemas
-* Distribuição das atividades entre integrantes.
-* Dependência de atividades criou gargalos no fluxo de trabalho.
-* Remoção acidental de arquivos da branch dev forçou a usar uma branch de uma issue mais recente como nova dev.
+* Curto Tempo Para Executar tarefas complexas.
 
 ### Ações
-* Definir melhor prazos e estimativas de esforço.
-* Melhorar distribuição de atividades entre integrantes. 
+* Estimar melhor o tempo de trabalho com a capacidade do grupo
+* Melhorar distribuição e colaboração de atividades entre integrantes. 
 * Planejamento baseado em prioridade focando em funcionalidades essenciais.
 
 ## Issues de teste

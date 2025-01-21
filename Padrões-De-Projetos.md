@@ -19,6 +19,7 @@ O padrão Factory Method é utilizado para encapsular a criação de objetos, pe
 **Exemplo de código**  
 ```jsx
 const [usuarioLogado, setUsuarioLogado] = useState(null);
+```
 
 ### Builder
 **Descrição**  
@@ -37,3 +38,4 @@ Object.entries(formData).forEach(([key, value]) => {
     formDataToSubmit.append(key, value);
   }
 });
+```

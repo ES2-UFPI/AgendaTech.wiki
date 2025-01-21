@@ -204,8 +204,8 @@ Post-it não foi implementada por ter sido considerada não essenciais ao projet
 
 | Descrição        | Valor        |
 |------------------|--------------|
-| **Data de Início**   | 14/012024   |
-| **Data de Término**  | 21/01/2024   |
+| **Data de Início**   | 14/01/2024   |
+| **Data de Término**  | 21/01/2025   |
 | **Total de Pontos**  | 39          |
 | **Duração**          | 7 dias      |
 | **Líder**            |[Delphino Luciani](https://github.com/dlpaf)|

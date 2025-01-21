@@ -292,8 +292,7 @@ Chat Global não foi implementado, devido a maior prioridade de outras issues(re
 |------------------------------------------------|---------------------|---------------------------------------------------------------------------|
 | Refactor Delphino        (Consolidação de Funções Condicionais)                                  | Delphino Luciani    | [Issue #119](https://github.com/ES2-UFPI/AgendaTech/issues/119)                                         |
 | Refactor Raimundo        (Movimentação de Métodos)                                 | Raimundo Nonato     | [Issue #122](https://github.com/ES2-UFPI/AgendaTech/issues/122)                                         |
-| Refactor Victor (Substitua Literal Mágico
-)         | Victor Matheus      | [Issue #120](https://github.com/ES2-UFPI/AgendaTech/issues/120)           |
+| Refactor Victor (Substitua Literal Mágico)         | Victor Matheus      | [Issue #120](https://github.com/ES2-UFPI/AgendaTech/issues/120)           |
 | Refactor Vival (Extração de Métodos) | Vival Jose         | [Issue #121](https://github.com/ES2-UFPI/AgendaTech/issues/121)          |
 
 # 📘 Resumo dos Padrões de Projeto Utilizados

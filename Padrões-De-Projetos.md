@@ -19,3 +19,21 @@ O padrão Factory Method é utilizado para encapsular a criação de objetos, pe
 **Exemplo de código**  
 ```jsx
 const [usuarioLogado, setUsuarioLogado] = useState(null);
+
+### Builder
+**Descrição**  
+O padrão **Builder** é aplicado para construir objetos complexos passo a passo, facilitando a configuração e manipulação de dados de maneira mais flexível.
+
+**Onde foi utilizado**  
+- Construção de objetos `FormData` para envio de formulários nos arquivos:  
+  - `CreateEvent.js`
+  - `RegisterUser.js`
+
+**Exemplo de código**  
+```javascript
+const formDataToSubmit = new FormData();
+Object.entries(formData).forEach(([key, value]) => {
+  if (value !== null) {
+    formDataToSubmit.append(key, value);
+  }
+});

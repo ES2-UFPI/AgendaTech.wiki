@@ -285,7 +285,7 @@ Chat Global não foi implementado, devido a maior prioridade de outras issues(re
 |------------------------------------------------|---------------------|---------------------------------------------------------------------------|
 | Testes                                         | Delphino Luciani    | [GitHub](https://github.com/...)                                         |
 | Testes                                         | Raimundo Nonato     | [GitHub](https://github.com/...)                                         |
-| Teste para Busca de Evento (Issue #109)         | Victor Matheus      | [Issue #109](https://github.com/ES2-UFPI/AgendaTech/issues/109)           |
+| Teste para Busca de Evento (Issue #39)         | Victor Matheus      | [Issue #109](https://github.com/ES2-UFPI/AgendaTech/issues/109)           |
 | Testes para a página não encontrada (Issue #100) | Vival Jose         | [Issue #100](https://github.com/ES2-UFPI/AgendaTech/issues/100)          |
 | Testes para Dead Links (Issue #101)            | Vival Jose          | [Issue #101](https://github.com/ES2-UFPI/AgendaTech/issues/101)          |
 

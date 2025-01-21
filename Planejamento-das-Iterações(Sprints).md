@@ -333,4 +333,6 @@ Os padrões comportamentais focam na interação entre objetos, promovendo a com
 
 Para mais detalhes sobre os padrões de projeto utilizados e suas implementações, consulte a documentação completa disponível na **[Wiki do Projeto](https://github.com/ES2-UFPI/AgendaTech/wiki/Padr%C3%B5es-De-Projetos)**.
 
+# 📊 Retrospectiva Geral
+Foi disponível uma Retrospectiva Geral, que passa sobre alguns pontos relevantes aprendidos na disciplina de Engenharia de Software 2, consulte a documentação completa disponível na **[Retrospectiva Geral](https://github.com/ES2-UFPI/AgendaTech/wiki/Retrospectiva-Geral)**.
 
